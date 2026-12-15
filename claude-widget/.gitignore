@@ -1,0 +1,8 @@
+# Written by the Claude widget checker (check.mjs) on each run; only widget.js,
+# widget.json and look.json are source.
+*.svg
+index.html
+preview.json
+start.js
+replies.json
+kept/

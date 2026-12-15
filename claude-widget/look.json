@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "On a track day: what is on now and next (time, session, run groups on track and in class), live countdown to the next item. Other days: next track event, date, name, organizer, track, days to go.",
+  "asked": "rebuild our schedule widget: near-black featured card, red accent, run-group color pills",
+  "theme": false,
+  "build": "meeting",
+  "things": ["pit board", "timing tower", "run-group wristband", "checkered flag", "grid slot number", "tech inspection sticker"],
+  "ideas": [
+    {
+      "name": "Pit board",
+      "body": "near-black board, big white numerals, red bar like the existing featured card",
+      "holds": "board numerals = days to go or next session time; lines under it = name, organizer, track",
+      "detail": "no track art, no notifications",
+      "own": false,
+      "ground": "#1B1B1B #262626 #D64545 #FFFFFF, dark twin same",
+      "type": "rounded",
+      "rows": "time column, then session label with colored run-group pills",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Timing tower",
+      "body": "vertical stack of rows, each led by a colored run-group tab, on charcoal",
+      "holds": "tab color = run group on track; row = time + session number",
+      "detail": "no countdown hero",
+      "own": false,
+      "ground": "#121419 #262A33 #478AD1 #CF4A50, dark twin same",
+      "type": "default",
+      "rows": "colored tab, time, group names",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Grid slot",
+      "body": "a big painted grid-box outline in white on asphalt grey holding the date",
+      "holds": "grid box = event date; caption = days to go",
+      "detail": "no schedule rows in small",
+      "own": false,
+      "ground": "#2B2D31 #3A3D42 #FFFFFF #E4BC44, dark twin same",
+      "type": "default",
+      "rows": "time and label",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain card",
+      "body": "white card, ink text, one red accent for the countdown and now marker",
+      "holds": "red number = days to go / minutes to next",
+      "detail": "no board shapes",
+      "own": false,
+      "ground": "#FFFFFF #F9FAFB #DC2626 #111827, dark twin #0E0E11 #18181C",
+      "type": "default",
+      "rows": "time, label, group pills",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
